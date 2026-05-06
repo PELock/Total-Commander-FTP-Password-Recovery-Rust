@@ -1,0 +1,13 @@
+# Rust build artifacts
+/target/
+
+# Rust / IDE leftovers
+**/*.rs.bk
+
+# Native binaries & debug symbols (outside target/, e.g. copied builds)
+*.exe
+*.pdb
+*.dll
+*.dylib
+*.so
+*.dSYM/

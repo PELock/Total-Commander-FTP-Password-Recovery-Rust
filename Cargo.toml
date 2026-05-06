@@ -1,0 +1,19 @@
+[package]
+name = "total-commander-ftp-password-recovery"
+version = "1.0.0"
+edition = "2021"
+rust-version = "1.70"
+license = "Apache-2.0"
+description = "Decode Total Commander wcx_ftp.ini FTP passwords from their stored hexadecimal representation."
+homepage = "https://www.pelock.com/products/total-commander-ftp-password-recovery"
+repository = "https://github.com/PELock/Total-Commander-FTP-Password-Recovery-Rust"
+keywords = ["total-commander", "ftp", "password", "decoder", "wcx_ftp"]
+authors = ["Bartosz Wójcik (https://www.pelock.com)"]
+readme = "README.md"
+
+[lib]
+name = "total_commander_ftp_password_recovery"
+
+[[bin]]
+name = "tc-ftp-password-decode"
+path = "src/main.rs"
