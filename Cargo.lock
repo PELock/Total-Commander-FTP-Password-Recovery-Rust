@@ -4,4 +4,4 @@ version = 3
 
 [[package]]
 name = "total-commander-ftp-password-recovery"
-version = "1.0.1"
+version = "1.0.0"
